@@ -1,0 +1,2 @@
+# Do not add a made-up publisher ID.
+# After AdSense approval, copy the exact ads.txt line supplied in your AdSense account here.
