@@ -1,0 +1,28 @@
+# Secrets and environment configuration
+.env
+.env.*
+!.env.example
+
+# Private records and credentials
+private-data/
+
+# Premium lesson source files
+private-lessons/
+
+# Development backups
+*.before-*
+*.backup
+*.image-backup
+*.tmp
+
+# Local administrator utility
+reset-admin.js
+
+# Dependencies and logs
+node_modules/
+npm-debug.log*
+
+# Local copies already migrated to Supabase
+data/articles.json
+uploads/articles/
+assets/css/style-backup.css

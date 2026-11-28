@@ -1,0 +1,2444 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
+
+:root {
+    --bg: #080e1c;
+    --surface: #101a2e;
+    --surface-light: #16243c;
+    --blue: #ff7a18;
+    --cyan: #ffe66d;
+    --white: #f4f7ff;
+    --muted: #9aa9c1;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    background: var(--bg);
+    color: var(--white);
+    font-family: 'Inter', Arial, sans-serif;
+    line-height: 1.7;
+}
+
+a { text-decoration: none; color: inherit; }
+
+.header {
+    min-height: 76px;
+    padding: 0 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #0b1324;
+    border-bottom: 1px solid #1b2940;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: 900;
+    letter-spacing: -1px;
+}
+
+.logo span { color: var(--cyan); }
+
+nav {
+    display: flex;
+    gap: 26px;
+    align-items: center;
+}
+
+nav a {
+    color: var(--muted);
+    font-size: 13px;
+    font-weight: 600;
+    transition: .3s;
+}
+
+nav a:hover { color: var(--cyan); }
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 0;
+    color: white;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 590px;
+    padding: 90px 9%;
+    display: grid;
+    grid-template-columns: 1.2fr .8fr;
+    align-items: center;
+    gap: 50px;
+    background:
+        radial-gradient(ellipse at 80% 45%, #4b2a12 0%, transparent 45%),
+        linear-gradient(120deg, #080e1c, #0d1930);
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    margin-bottom: 17px;
+}
+
+.hero h1 {
+    font-size: clamp(40px, 6vw, 65px);
+    line-height: 1.12;
+    font-weight: 900;
+    letter-spacing: -3px;
+}
+
+.hero h1 span,
+.learning h2 span { color: var(--cyan); }
+
+.hero-description {
+    color: var(--muted);
+    max-width: 510px;
+    margin: 23px 0 30px;
+    font-size: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: 800;
+    transition: .3s;
+}
+
+.primary {
+    background: var(--blue);
+    color: white;
+}
+
+.primary:hover {
+    background: #ff9a42;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    border: 1px solid #49617f;
+    color: white;
+}
+
+.secondary:hover { border-color: var(--cyan); }
+
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.visual-card {
+    width: 100%;
+    max-width: 340px;
+    padding: 40px 30px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, #192b49, #101a2e);
+    border: 1px solid #67451f;
+    box-shadow: 0 25px 70px #0008;
+    transform: rotate(2deg);
+}
+
+.visual-icon {
+    font-size: 75px;
+    font-weight: 900;
+    color: var(--cyan);
+    margin-bottom: 20px;
+}
+
+.visual-card h3 { font-size: 23px; }
+.visual-card p { color: var(--muted); margin: 8px 0 25px; }
+
+.code-line {
+    height: 7px;
+    width: 90%;
+    background: #ff7a18;
+    border-radius: 10px;
+    margin-top: 13px;
+    opacity: .8;
+}
+
+.code-line.short { width: 50%; background: var(--cyan); }
+.code-line.medium { width: 70%; }
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 28px 8%;
+    background: #101a2e;
+    border-top: 1px solid #49351e;
+    border-bottom: 1px solid #49351e;
+}
+
+.stats div {
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+.stats strong {
+    color: var(--cyan);
+    font-size: 26px;
+    font-weight: 900;
+}
+
+.stats span {
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.section { padding: 95px 8%; }
+
+.section-heading { margin-bottom: 35px; }
+
+.section-heading h2,
+.learning h2 {
+    font-size: 37px;
+    line-height: 1.2;
+    letter-spacing: -1px;
+}
+
+.section-heading p:not(.eyebrow) {
+    color: var(--muted);
+    margin-top: 10px;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px;
+}
+
+.category-card {
+    position: relative;
+    padding: 27px 22px;
+    min-height: 245px;
+    border-radius: 12px;
+    border: 1px solid #233652;
+    background: var(--surface);
+    transition: .3s;
+}
+
+.category-card:hover {
+    transform: translateY(-7px);
+    border-color: var(--blue);
+    background: var(--surface-light);
+}
+
+.card-number {
+    position: absolute;
+    right: 18px;
+    top: 15px;
+    color: #526582;
+    font-size: 12px;
+}
+
+.category-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 10px;
+    background: #51331b;
+    color: var(--cyan);
+    display: grid;
+    place-items: center;
+    font-size: 12px;
+    font-weight: 900;
+    margin-bottom: 22px;
+}
+
+.category-card h3 { font-size: 17px; }
+
+.category-card p {
+    color: var(--muted);
+    font-size: 12px;
+    margin: 12px 0 20px;
+}
+
+.card-link {
+    color: var(--cyan);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.learning {
+    padding: 85px 9%;
+    background: #101a2e;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.learning h2 { font-size: 46px; }
+
+.learning > div:first-child > p:not(.eyebrow) {
+    color: var(--muted);
+    margin: 20px 0 25px;
+    max-width: 420px;
+}
+
+.learning-box {
+    padding: 22px;
+    border: 1px solid #67451f;
+    border-radius: 13px;
+    background: #0b1425;
+}
+
+.learning-item {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    padding: 18px 5px;
+    border-bottom: 1px solid #24344d;
+}
+
+.learning-item:last-child { border: none; }
+
+.learning-item > span {
+    color: var(--cyan);
+    font-size: 19px;
+    font-weight: 900;
+}
+
+.learning-item h3 { font-size: 14px; }
+
+.learning-item p {
+    color: var(--muted);
+    font-size: 11px;
+}
+
+.learning-item strong {
+    margin-left: auto;
+    font-size: 10px;
+    color: #5ed9ff;
+}
+
+.learning-item.premium strong { color: #ffc65e; }
+
+.cta {
+    text-align: center;
+    padding: 90px 20px;
+    background: radial-gradient(ellipse at center, #4b2d12, #080e1c 70%);
+}
+
+.cta h2 {
+    font-size: clamp(35px, 5vw, 50px);
+    line-height: 1.2;
+}
+
+.cta > p:not(.eyebrow) {
+    color: var(--muted);
+    margin: 15px 0 25px;
+}
+
+.footer {
+    padding: 40px 8%;
+    background: #060b15;
+    text-align: center;
+    border-top: 1px solid #1c2c43;
+}
+
+.footer p {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 10px;
+}
+
+.footer .copyright {
+    margin-top: 25px;
+    color: #63738c;
+}
+
+@media (max-width: 900px) {
+    .category-grid { grid-template-columns: repeat(2, 1fr); }
+    .hero { padding: 75px 6%; }
+}
+
+@media (max-width: 650px) {
+    .header { padding: 0 5%; }
+    .logo { font-size: 18px; }
+    .menu-toggle { display: block; }
+
+    nav {
+        display: none;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: #0b1324;
+        padding: 20px;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        border-bottom: 1px solid #67451f;
+    }
+
+    nav.active { display: flex; }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 45px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+        letter-spacing: -2px;
+    }
+
+    .hero-visual { padding: 0 10px; }
+
+    .stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 25px;
+    }
+
+    .section { padding: 65px 6%; }
+    .category-grid { grid-template-columns: 1fr; }
+    .category-card { min-height: 210px; }
+
+    .learning {
+        grid-template-columns: 1fr;
+        padding: 65px 7%;
+        gap: 35px;
+    }
+
+    .learning h2 { font-size: 40px; }
+    .cta { padding: 70px 6%; }
+}
+
+/* HYDRA TECH - LIGHT ORANGE & SKY YELLOW THEME */
+
+:root {
+    --bg: #fffaf0;
+    --surface: #ffffff;
+    --surface-light: #fff1d6;
+    --blue: #f47721;
+    --cyan: #ffd84d;
+    --white: #252525;
+    --muted: #686868;
+}
+
+body {
+    background: var(--bg);
+    color: #252525;
+}
+
+.header {
+    background: #ffffff;
+    border-bottom: 1px solid #f0dfc4;
+}
+
+.logo span,
+nav a:hover {
+    color: #f47721;
+}
+
+nav a {
+    color: #555555;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 85% 45%, #ffe6a8 0%, transparent 45%),
+        linear-gradient(120deg, #fffaf0, #fff1d6);
+}
+
+.hero h1 span,
+.learning h2 span {
+    color: #f47721;
+}
+
+.hero-description {
+    color: #686868;
+}
+
+.primary {
+    background: #f47721;
+    color: #ffffff;
+}
+
+.primary:hover {
+    background: #d95d0b;
+}
+
+.secondary {
+    border-color: #f47721;
+    color: #333333;
+}
+
+.secondary:hover {
+    background: #fff0d6;
+}
+
+.visual-card {
+    background: linear-gradient(145deg, #ffffff, #ffe9bd);
+    border: 1px solid #f4d49b;
+    box-shadow: 0 25px 70px #b7792630;
+}
+
+.visual-icon {
+    color: #f47721;
+}
+
+.visual-card p,
+.category-card p,
+.learning-item p {
+    color: #686868;
+}
+
+.code-line {
+    background: #f47721;
+}
+
+.code-line.short {
+    background: #ffd84d;
+}
+
+.stats {
+    background: #ffffff;
+    border-color: #f0dfc4;
+}
+
+.stats strong {
+    color: #f47721;
+}
+
+.stats span {
+    color: #686868;
+}
+
+.section-heading p:not(.eyebrow) {
+    color: #686868;
+}
+
+.category-card {
+    background: #ffffff;
+    border-color: #f0dfc4;
+    box-shadow: 0 8px 25px #b7792610;
+}
+
+.category-card:hover {
+    background: #fff8e9;
+    border-color: #f47721;
+}
+
+.card-number {
+    color: #b9a98f;
+}
+
+.category-icon {
+    background: #fff0d6;
+    color: #f47721;
+}
+
+.card-link {
+    color: #e76513;
+}
+
+.learning {
+    background: #fff0d6;
+}
+
+.learning > div:first-child > p:not(.eyebrow) {
+    color: #686868;
+}
+
+.learning-box {
+    background: #ffffff;
+    border-color: #f0d9ad;
+}
+
+.learning-item {
+    border-color: #f0e3cd;
+}
+
+.learning-item > span {
+    color: #f47721;
+}
+
+.learning-item strong {
+    color: #d96517;
+}
+
+.learning-item.premium strong {
+    color: #bd8a00;
+}
+
+.cta {
+    background: radial-gradient(ellipse at center, #ffe5a8, #fffaf0 75%);
+}
+
+.cta > p:not(.eyebrow) {
+    color: #686868;
+}
+
+.eyebrow {
+    color: #e76513;
+}
+
+.footer {
+    background: #252525;
+    border-color: #444444;
+}
+
+.footer p {
+    color: #dddddd;
+}
+
+.footer .copyright {
+    color: #aaaaaa;
+}
+
+@media (max-width: 650px) {
+    nav {
+        background: #ffffff;
+        border-color: #f0dfc4;
+    }
+}
+
+/* HYDRA TECH - RICH ORANGE & GOLD THEME */
+
+:root {
+    --bg: #252321;
+    --surface: #342b25;
+    --surface-light: #40352c;
+    --blue: #ff7900;
+    --cyan: #ffd447;
+    --white: #fff5e8;
+    --muted: #c6b8a8;
+}
+
+body {
+    background: #252321;
+    color: #fff5e8;
+}
+
+.header {
+    background: #302720;
+    border-color: #514032;
+}
+
+.logo span,
+nav a:hover {
+    color: #ffd447;
+}
+
+nav a { color: #e0d2c2; }
+
+.hero {
+    background:
+        radial-gradient(ellipse at 82% 45%, #69401e 0%, transparent 48%),
+        linear-gradient(120deg, #252321, #342b25);
+}
+
+.hero h1 span,
+.learning h2 span { color: #ffd447; }
+
+.hero-description,
+.section-heading p:not(.eyebrow),
+.category-card p,
+.learning-item p,
+.learning > div:first-child > p:not(.eyebrow),
+.cta > p:not(.eyebrow) {
+    color: #c6b8a8;
+}
+
+.primary { background: #ff7900; color: #ffffff; }
+.primary:hover { background: #e66b00; }
+
+.secondary {
+    border-color: #ff9a38;
+    color: #fff5e8;
+}
+
+.secondary:hover { background: #493421; }
+
+.visual-card {
+    background: linear-gradient(145deg, #49382b, #302720);
+    border-color: #80502b;
+    box-shadow: 0 25px 70px #0006;
+}
+
+.visual-icon { color: #ffd447; }
+.code-line { background: #ff7900; }
+.code-line.short { background: #ffd447; }
+
+.stats {
+    background: #342b25;
+    border-color: #514032;
+}
+
+.stats strong { color: #ffd447; }
+.stats span { color: #c6b8a8; }
+
+.category-card {
+    background: #342b25;
+    border-color: #514032;
+    box-shadow: 0 8px 25px #0002;
+}
+
+.category-card:hover {
+    background: #40352c;
+    border-color: #ff7900;
+}
+
+.card-number { color: #a9947e; }
+
+.category-icon {
+    background: #60401f;
+    color: #ffd447;
+}
+
+.card-link { color: #ff9b45; }
+
+.learning { background: #302720; }
+
+.learning-box {
+    background: #252321;
+    border-color: #514032;
+}
+
+.learning-item { border-color: #514032; }
+.learning-item > span { color: #ffd447; }
+.learning-item strong { color: #ff9b45; }
+.learning-item.premium strong { color: #ffd447; }
+
+.cta {
+    background: radial-gradient(ellipse at center, #67401e, #252321 75%);
+}
+
+.eyebrow { color: #ffd447; }
+
+.footer {
+    background: #171513;
+    border-color: #514032;
+}
+
+.footer p { color: #c6b8a8; }
+.footer .copyright { color: #988b7d; }
+
+@media (max-width: 650px) {
+    nav {
+        background: #302720;
+        border-color: #514032;
+    }
+}
+
+/* FINAL TECHPULSE UGANDA BRAND PALETTE */
+
+:root {
+    --bg: #29231F;
+    --surface: #342C26;
+    --surface-light: #40352D;
+    --blue: #FF7900;
+    --cyan: #FFD447;
+    --white: #FFF5E8;
+    --muted: #C9BBAE;
+}
+
+body {
+    background: #29231F;
+    color: #FFF5E8;
+}
+
+.header {
+    background: #29231F;
+}
+
+.hero {
+    background:
+        radial-gradient(ellipse at 82% 45%, #62401F 0%, transparent 48%),
+        #29231F;
+}
+
+.category-card,
+.learning-box {
+    background: #342C26;
+}
+
+.category-card:hover {
+    background: #40352D;
+}
+
+.learning {
+    background: #302822;
+}
+
+.footer {
+    background: #191613;
+}
+
+.hero h1 span,
+.learning h2 span,
+.stats strong,
+.visual-icon {
+    color: #FFD447;
+}
+
+.eyebrow,
+.card-link {
+    color: #FF9A35;
+}
+
+/* TECHPULSE UGANDA - FOREST GREEN THEME */
+
+:root {
+    --bg: #123B2A;
+    --surface: #1B4A35;
+    --surface-light: #245A40;
+    --blue: #FF7900;
+    --cyan: #FFD447;
+    --white: #FFF5E8;
+    --muted: #D0DFD4;
+}
+
+body {
+    background: #123B2A;
+    color: #FFF5E8;
+}
+
+.header {
+    background: #102F23;
+    border-color: #326047;
+}
+
+nav a { color: #D0DFD4; }
+
+nav a:hover,
+.logo span { color: #FFD447; }
+
+.hero {
+    background:
+        radial-gradient(ellipse at 82% 45%, #286342 0%, transparent 48%),
+        linear-gradient(120deg, #123B2A, #19452F);
+}
+
+.hero h1 span,
+.learning h2 span,
+.stats strong,
+.visual-icon {
+    color: #FFD447;
+}
+
+.eyebrow,
+.card-link { color: #FF9A35; }
+
+.hero-description,
+.section-heading p:not(.eyebrow),
+.category-card p,
+.learning-item p,
+.learning > div:first-child > p:not(.eyebrow),
+.cta > p:not(.eyebrow) {
+    color: #D0DFD4;
+}
+
+.primary {
+    background: #FF7900;
+    color: #ffffff;
+}
+
+.primary:hover { background: #E66B00; }
+
+.secondary {
+    border-color: #FFD447;
+    color: #FFF5E8;
+}
+
+.visual-card {
+    background: linear-gradient(145deg, #245A40, #163B2B);
+    border-color: #43805A;
+}
+
+.code-line { background: #FF7900; }
+.code-line.short { background: #FFD447; }
+
+.stats {
+    background: #19452F;
+    border-color: #326047;
+}
+
+.stats span { color: #D0DFD4; }
+
+.category-card {
+    background: #1B4A35;
+    border-color: #326047;
+}
+
+.category-card:hover {
+    background: #245A40;
+    border-color: #FF7900;
+}
+
+.category-icon {
+    background: #285E40;
+    color: #FFD447;
+}
+
+.learning { background: #153D2B; }
+
+.learning-box {
+    background: #123B2A;
+    border-color: #326047;
+}
+
+.learning-item { border-color: #326047; }
+.learning-item > span { color: #FFD447; }
+.learning-item strong { color: #FF9A35; }
+.learning-item.premium strong { color: #FFD447; }
+
+.cta {
+    background: radial-gradient(ellipse at center, #286342, #123B2A 75%);
+}
+
+.footer {
+    background: #0B251A;
+    border-color: #326047;
+}
+
+.footer p { color: #D0DFD4; }
+.footer .copyright { color: #A4BCAF; }
+
+@media (max-width: 650px) {
+    nav {
+        background: #102F23;
+        border-color: #326047;
+    }
+}
+
+/* MIDNIGHT BLUE + SKY BLUE BRAND THEME */
+
+:root {
+    --bg: #102A43;
+    --surface: #173B5E;
+    --surface-light: #204D73;
+    --blue: #FF7900;
+    --cyan: #38BDF8;
+    --white: #FFF5E8;
+    --muted: #C5D9E8;
+}
+
+body { background: #102A43; color: #FFF5E8; }
+.header { background: #0B2035; }
+nav a { color: #C5D9E8; }
+nav a:hover, .logo span { color: #38BDF8; }
+
+.hero {
+    background: radial-gradient(ellipse at 82% 45%, #20547C, transparent 48%), #102A43;
+}
+
+.hero h1 span, .learning h2 span,
+.stats strong, .visual-icon { color: #38BDF8; }
+
+.eyebrow, .card-link { color: #38BDF8; }
+
+.category-card, .learning-box { background: #173B5E; }
+.category-card:hover { background: #204D73; }
+.category-icon { background: #245477; color: #38BDF8; }
+
+.stats { background: #173B5E; }
+.learning { background: #0E263D; }
+
+.visual-card {
+    background: linear-gradient(145deg, #204D73, #102A43);
+    border-color: #38BDF8;
+}
+
+.code-line { background: #FF7900; }
+.code-line.short { background: #38BDF8; }
+
+.footer { background: #071827; }
+
+@media (max-width: 650px) {
+    nav { background: #0B2035; }
+}
+
+/* TECHPULSE - SKY BLUE BACKGROUND BRAND */
+
+:root {
+    --bg: #38BDF8;
+    --surface: #FFFFFF;
+    --surface-light: #E5F6FF;
+    --blue: #FF7900;
+    --cyan: #FFD447;
+    --white: #102A43;
+    --muted: #36566B;
+}
+
+body {
+    background: #38BDF8;
+    color: #102A43;
+}
+
+.header {
+    background: #E5F6FF;
+    border-color: #B4E8FF;
+}
+
+.logo span, nav a:hover { color: #FF7900; }
+nav a { color: #102A43; }
+
+.hero {
+    background: linear-gradient(135deg, #38BDF8, #8BDFFF);
+}
+
+.hero h1 span, .learning h2 span { color: #FF7900; }
+
+.hero-description,
+.section-heading p:not(.eyebrow),
+.category-card p,
+.learning-item p,
+.learning > div:first-child > p:not(.eyebrow),
+.cta > p:not(.eyebrow) {
+    color: #294C63;
+}
+
+.eyebrow { color: #A94B00; }
+
+.primary {
+    background: #FF7900;
+    color: #FFFFFF;
+}
+
+.secondary {
+    border-color: #FF7900;
+    color: #102A43;
+}
+
+.visual-card {
+    background: #FFFFFF;
+    border-color: #FFD447;
+}
+
+.visual-icon { color: #FF7900; }
+.code-line { background: #FF7900; }
+.code-line.short { background: #FFD447; }
+
+.stats {
+    background: #FFFFFF;
+    border-color: #B4E8FF;
+}
+
+.stats strong { color: #FF7900; }
+.stats span { color: #36566B; }
+
+.category-card {
+    background: #FFFFFF;
+    border-color: #B4E8FF;
+}
+
+.category-card:hover {
+    background: #FFF9E8;
+    border-color: #FF7900;
+}
+
+.category-icon {
+    background: #FFF0C2;
+    color: #FF7900;
+}
+
+.card-link { color: #C95600; }
+
+.learning { background: #E5F6FF; }
+
+.learning-box {
+    background: #FFFFFF;
+    border-color: #B4E8FF;
+}
+
+.learning-item { border-color: #E2EDF4; }
+.learning-item > span { color: #FF7900; }
+.learning-item strong { color: #C95600; }
+.learning-item.premium strong { color: #9B7500; }
+
+.cta { background: #8BDFFF; }
+
+.footer {
+    background: #102A43;
+    border-color: #36566B;
+}
+
+.footer p { color: #E5F6FF; }
+.footer .copyright { color: #B4D0E2; }
+
+@media (max-width: 650px) {
+    nav {
+        background: #E5F6FF;
+        border-color: #B4E8FF;
+    }
+}
+
+/* TECHPULSE - SOFT DARK-WHITE THEME */
+
+:root {
+    --bg: #F1F3F5;
+    --surface: #FFFFFF;
+    --surface-light: #E5E9ED;
+    --blue: #FF7900;
+    --cyan: #FFD447;
+    --white: #263238;
+    --muted: #626D75;
+}
+
+body {
+    background: #F1F3F5;
+    color: #263238;
+}
+
+.header {
+    background: #FFFFFF;
+    border-color: #DCE1E5;
+}
+
+nav a { color: #39454D; }
+nav a:hover, .logo span { color: #FF7900; }
+
+.hero {
+    background: linear-gradient(135deg, #F1F3F5, #E3E8EC);
+}
+
+.hero h1 span, .learning h2 span { color: #FF7900; }
+
+.hero-description,
+.category-card p,
+.learning-item p,
+.cta > p:not(.eyebrow) {
+    color: #626D75;
+}
+
+.eyebrow { color: #C75B00; }
+
+.primary { background: #FF7900; color: #FFFFFF; }
+
+.secondary {
+    border-color: #FF7900;
+    color: #263238;
+}
+
+.visual-card {
+    background: #FFFFFF;
+    border-color: #FFD447;
+    box-shadow: 0 20px 50px #26323815;
+}
+
+.visual-icon { color: #FF7900; }
+.code-line { background: #FF7900; }
+.code-line.short { background: #FFD447; }
+
+.stats {
+    background: #FFFFFF;
+    border-color: #DCE1E5;
+}
+
+.stats strong { color: #FF7900; }
+.stats span { color: #626D75; }
+
+.category-card {
+    background: #FFFFFF;
+    border-color: #DCE1E5;
+    box-shadow: 0 8px 25px #2632380c;
+}
+
+.category-card:hover {
+    background: #FFF9EA;
+    border-color: #FF7900;
+}
+
+.category-icon {
+    background: #FFF0C2;
+    color: #D96800;
+}
+
+.card-link { color: #C75B00; }
+
+.learning { background: #E5E9ED; }
+
+.learning-box {
+    background: #FFFFFF;
+    border-color: #DCE1E5;
+}
+
+.learning-item { border-color: #E5E9ED; }
+.learning-item > span { color: #FF7900; }
+.learning-item strong { color: #C75B00; }
+.learning-item.premium strong { color: #967000; }
+
+.cta {
+    background: linear-gradient(135deg, #E5E9ED, #FFF0C2);
+}
+
+.footer {
+    background: #17212B;
+    border-color: #303E49;
+}
+
+.footer p { color: #DCE4EA; }
+.footer .copyright { color: #A9B6C0; }
+
+@media (max-width: 650px) {
+    nav {
+        background: #FFFFFF;
+        border-color: #DCE1E5;
+    }
+}
+
+/* TECHPULSE - Charcoal and Grey Theme */
+:root {
+    --bg: #D9DEE3;
+    --surface: #C7CDD3;
+    --surface-light: #343B43;
+    --blue: #FF7900;
+    --cyan: #FFD447;
+    --white: #263238;
+    --muted: #59636D;
+}
+
+body {
+    background: #D9DEE3 !important;
+    color: #263238 !important;
+}
+
+header, .header, nav {
+    background: #343B43 !important;
+}
+
+.hero {
+    background: linear-gradient(135deg, #D9DEE3, #BFC7CF) !important;
+}
+
+.card, .category-card, .course-card, .news-card {
+    background: #C7CDD3 !important;
+    color: #263238 !important;
+    border: 1px solid #AEB7C0 !important;
+}
+
+section:nth-of-type(even) {
+    background: #343B43;
+    color: #FFFFFF;
+}
+
+section:nth-of-type(even) p {
+    color: #D9DEE3;
+}
+
+button, .btn, .button {
+    background: #FF7900 !important;
+    color: #FFFFFF !important;
+}
+
+.highlight, .accent {
+    color: #FFD447 !important;
+}
+
+footer {
+    background: #252C33 !important;
+    color: #FFFFFF !important;
+}
+
+a {
+    color: #E66B00;
+}
+
+header a, nav a, footer a {
+    color: #FFFFFF;
+}
+
+
+/* News page readability improvements */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 20px;
+}
+
+.news-card {
+    background: #C7CDD3 !important;
+    color: #263238 !important;
+    padding: 24px !important;
+    border: 1px solid #AEB7C0 !important;
+    border-radius: 12px;
+    margin-bottom: 10px;
+}
+
+.news-card h3 {
+    color: #263238 !important;
+    margin-bottom: 12px;
+}
+
+.news-card p {
+    color: #46515B !important;
+    line-height: 1.7;
+}
+
+.news-card a {
+    color: #D96500 !important;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.news-card a:hover {
+    color: #263238 !important;
+}
+
+.news-card:hover {
+    transform: translateY(-4px);
+    transition: 0.3s ease;
+}
+
+
+/* GLOBAL TECHPULSE READABILITY FIX */
+
+body {
+    color: #263238 !important;
+}
+
+main p,
+section p,
+article p,
+.card p,
+.course-card p,
+.news-card p {
+    color: #46515B !important;
+    line-height: 1.7;
+}
+
+h1, h2, h3, h4 {
+    color: #263238;
+}
+
+.card, .news-card, .course-card,
+.category-card {
+    background: #C7CDD3 !important;
+    color: #263238 !important;
+    padding: 22px;
+    border-radius: 12px;
+}
+
+.card p, .news-card p,
+.course-card p, .category-card p {
+    color: #46515B !important;
+}
+
+.hero h1, .hero h2 {
+    color: #263238 !important;
+}
+
+.hero p {
+    color: #46515B !important;
+}
+
+header h1, header h2,
+header nav a, footer,
+footer h3, footer p {
+    color: #FFFFFF !important;
+}
+
+button, .btn {
+    background: #FF7900 !important;
+    color: #FFFFFF !important;
+}
+
+
+/* TECHPULSE DARK BLUE THEME */
+
+:root {
+    --bg: #071B33;
+    --surface: #102B4C;
+    --surface-light: #17395E;
+    --blue: #FF7900;
+    --cyan: #FFD447;
+    --white: #F4F7FB;
+    --muted: #C4D0DE;
+}
+
+body {
+    background: #071B33 !important;
+    color: #F4F7FB !important;
+}
+
+header, .header, nav {
+    background: #061529 !important;
+}
+
+main, section, .section {
+    background-color: #071B33;
+    color: #F4F7FB;
+}
+
+.hero {
+    background: linear-gradient(135deg, #102B4C, #071B33) !important;
+}
+
+.hero h1, .hero h2 {
+    color: #FFD447 !important;
+}
+
+.hero p {
+    color: #F4F7FB !important;
+}
+
+.card, .news-card, .course-card,
+.category-card {
+    background: #102B4C !important;
+    color: #F4F7FB !important;
+    border: 1px solid #24486D !important;
+    border-radius: 12px;
+    padding: 22px;
+}
+
+.card h3, .news-card h3,
+.course-card h3, .category-card h3 {
+    color: #FFD447 !important;
+}
+
+.card p, .news-card p,
+.course-card p, .category-card p {
+    color: #D5DFEA !important;
+}
+
+h1, h2, h3, h4 {
+    color: #F4F7FB;
+}
+
+a {
+    color: #FF7900;
+}
+
+header a, nav a {
+    color: #FFFFFF !important;
+}
+
+button, .btn, .button {
+    background: #FF7900 !important;
+    color: #FFFFFF !important;
+    border: none;
+}
+
+.highlight, .accent {
+    color: #FFD447 !important;
+}
+
+footer {
+    background: #061529 !important;
+    color: #FFFFFF !important;
+}
+
+footer h3 {
+    color: #FFD447 !important;
+}
+
+footer p {
+    color: #D5DFEA !important;
+}
+
+
+/* HOMEPAGE HERO ILLUSTRATION FIX */
+
+.visual-card {
+    background: linear-gradient(145deg, #102B4C, #061529) !important;
+    border: 1px solid #FF7900 !important;
+    color: #FFFFFF !important;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+}
+
+.visual-card h3 {
+    color: #FFD447 !important;
+}
+
+.visual-icon {
+    color: #FF7900 !important;
+}
+
+.visual-card .code-line {
+    background: #FF7900 !important;
+    opacity: 0.8;
+}
+
+.visual-card .code-line.short {
+    background: #FFD447 !important;
+}
+
+.visual-card .code-line.medium {
+    background: #41658A !important;
+}
+
+
+/* TECHPULSE PROFESSIONAL COLOUR SYSTEM */
+
+:root {
+    --bg: #081A2F;
+    --surface: #122B46;
+    --surface-light: #1B3B5C;
+    --blue: #FF7900;
+    --cyan: #FFD166;
+    --white: #F5F7FA;
+    --muted: #C4D0DE;
+}
+
+body {
+    background: #081A2F !important;
+    color: #F5F7FA !important;
+}
+
+/* Header */
+header, .header {
+    background: #061426 !important;
+    color: #F5F7FA !important;
+}
+
+header a, nav a {
+    color: #F5F7FA !important;
+}
+
+/* Main sections */
+main, section {
+    color: #F5F7FA;
+}
+
+section p, main p {
+    color: #C4D0DE;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(135deg, #122B46, #081A2F) !important;
+}
+
+.hero h1, .hero h2 {
+    color: #FFD166 !important;
+}
+
+.hero p, .hero-description {
+    color: #F5F7FA !important;
+}
+
+/* All cards */
+.visual-card, .category-card,
+.news-card, .course-card, .card {
+    background: #122B46 !important;
+    color: #F5F7FA !important;
+    border: 1px solid #294866 !important;
+}
+
+.visual-card h3, .category-card h3,
+.news-card h3, .course-card h3,
+.card h3 {
+    color: #FFD166 !important;
+}
+
+.visual-card p, .category-card p,
+.news-card p, .course-card p,
+.card p {
+    color: #D5DFEA !important;
+}
+
+/* Links */
+a, .card-link {
+    color: #FF9A3D;
+}
+
+.news-card a, .course-card a {
+    color: #FF9A3D !important;
+}
+
+/* Buttons */
+button, .btn, .button {
+    background: #FF7900 !important;
+    color: #FFFFFF !important;
+    border: none !important;
+}
+
+/* Coding illustration */
+.visual-icon {
+    color: #FF7900 !important;
+}
+
+.visual-card .code-line {
+    background: #FF9A3D !important;
+}
+
+/* Forms */
+input, textarea, select {
+    background: #122B46 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #45617C !important;
+}
+
+input::placeholder, textarea::placeholder {
+    color: #B7C5D4 !important;
+}
+
+label {
+    color: #F5F7FA !important;
+}
+
+/* Footer */
+footer {
+    background: #061426 !important;
+    color: #F5F7FA !important;
+}
+
+footer h3 {
+    color: #FFD166 !important;
+}
+
+footer p {
+    color: #C4D0DE !important;
+}
+
+/* Smooth card interaction */
+.category-card, .news-card, .course-card {
+    transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.category-card:hover, .news-card:hover,
+.course-card:hover {
+    transform: translateY(-4px);
+    border-color: #FF7900 !important;
+}
+
+
+
+/* TECHPULSE ORIGINAL PORTRAIT HERO */
+.hero-visual {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-portrait {
+    width: 100%;
+    max-width: 370px;
+    padding: 8px;
+    border-radius: 22px;
+    border: 2px solid rgba(255,255,255,.25);
+    box-shadow: 0 20px 55px rgba(0,0,0,.2);
+    overflow: hidden;
+}
+
+.hero-portrait img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+}
+
+@media (max-width: 650px) {
+    .hero-visual {
+        padding: 0;
+    }
+
+    .hero-portrait {
+        max-width: 320px;
+    }
+}
+
+/* TECHPULSE - FULL PORTRAIT HERO WITH TEXT OVERLAY */
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    min-height: 850px;
+    padding: 40px 5%;
+    overflow: hidden;
+    background: #102a23;
+}
+
+.hero-visual {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0;
+}
+
+.hero-portrait {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.hero-portrait img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        to bottom,
+        transparent 35%,
+        rgba(8, 30, 22, .25) 55%,
+        rgba(8, 30, 22, .88) 100%
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: min(100%, 760px);
+    margin: 0 auto;
+    padding: 25px;
+    text-align: center;
+    border-radius: 18px;
+    background: rgba(12, 43, 32, .72);
+    backdrop-filter: blur(5px);
+}
+
+.hero-content .eyebrow,
+.hero-content .hero-description {
+    color: #ffffff;
+}
+
+.hero h1 {
+    color: #ffffff;
+}
+
+.hero h1 span {
+    color: #FFD447;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        min-height: 800px;
+        padding: 25px 5%;
+    }
+
+    .hero-content {
+        padding: 20px 14px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+}
+
+/* TECHPULSE — FULL PORTRAIT WITH TEXT OVERLAY */
+.hero {
+    position: relative;
+    display: block;
+    min-height: 780px;
+    padding: 0;
+    overflow: hidden;
+    background: #10251c;
+}
+
+.hero-visual {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    padding: 0;
+}
+
+.hero-portrait {
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.hero-portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 0;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        0deg,
+        rgba(5, 20, 14, .94) 0%,
+        rgba(5, 20, 14, .62) 38%,
+        rgba(5, 20, 14, .05) 100%
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: absolute;
+    z-index: 2;
+    left: 6%;
+    right: 6%;
+    bottom: 8%;
+    max-width: 680px;
+    padding: 28px;
+    color: #fff;
+    background: rgba(8, 25, 18, .68);
+    border: 1px solid rgba(255,255,255,.2);
+    border-radius: 18px;
+    backdrop-filter: blur(5px);
+}
+
+.hero-content h1,
+.hero-content p {
+    color: #fff;
+}
+
+@media (max-width: 650px) {
+    .hero {
+        min-height: 720px;
+    }
+
+    .hero-content {
+        left: 14px;
+        right: 14px;
+        bottom: 20px;
+        padding: 20px;
+    }
+}
+
+/* TECHPULSE — FINAL LEFT TEXT / RIGHT PORTRAIT DESIGN */
+
+.hero {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 35px;
+    min-height: 650px;
+    padding: 55px 7%;
+    overflow: hidden;
+    background: #102a23;
+}
+
+.hero::after {
+    display: none;
+}
+
+.hero-content {
+    position: relative;
+    inset: auto;
+    z-index: 2;
+    width: 100%;
+    max-width: 650px;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    color: #fff;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    backdrop-filter: none;
+}
+
+.hero-content .eyebrow,
+.hero-content .hero-description,
+.hero-content h1 {
+    color: #fff;
+}
+
+.hero h1 span {
+    color: #FFD447;
+}
+
+.hero-buttons {
+    justify-content: flex-start;
+}
+
+.hero-visual {
+    position: relative;
+    inset: auto;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    min-width: 0;
+    min-height: 560px;
+    padding: 0;
+}
+
+.hero-portrait {
+    width: 100%;
+    max-width: 500px;
+    height: 560px;
+    padding: 0;
+    border: 0;
+    border-radius: 18px;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.hero-portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    border-radius: 18px;
+}
+
+/* MOBILE LAYOUT */
+@media (max-width: 760px) {
+    .hero {
+        grid-template-columns: 1fr;
+        gap: 25px;
+        min-height: auto;
+        padding: 45px 6% 30px;
+    }
+
+    .hero-content {
+        text-align: left;
+    }
+
+    .hero-visual {
+        min-height: 400px;
+    }
+
+    .hero-portrait {
+        height: 420px;
+        max-width: 100%;
+    }
+
+    .hero-buttons {
+        justify-content: flex-start;
+        flex-wrap: wrap;
+    }
+}
+
+/* TECHPULSE — FULL-WIDTH LANDSCAPE BACKGROUND HERO */
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    min-height: 680px;
+    padding: 65px 7%;
+    overflow: hidden;
+    background: #102a23;
+}
+
+.hero-visual {
+    position: absolute;
+    inset: 0;
+    z-index: 0;
+    display: block;
+    width: 100%;
+    height: 100%;
+    padding: 0;
+}
+
+.hero-portrait {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    overflow: hidden;
+}
+
+.hero-portrait img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 30%;
+    border-radius: 0;
+}
+
+.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(5, 20, 14, .88) 0%,
+        rgba(5, 20, 14, .65) 45%,
+        rgba(5, 20, 14, .12) 100%
+    );
+    pointer-events: none;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    width: 58%;
+    max-width: 680px;
+    margin: 0;
+    padding: 0;
+    text-align: left;
+    color: #fff;
+    background: transparent;
+    border: 0;
+    border-radius: 0;
+    backdrop-filter: none;
+}
+
+.hero-content .eyebrow,
+.hero-content .hero-description,
+.hero-content h1 {
+    color: #fff;
+}
+
+.hero h1 span {
+    color: #FFD447;
+}
+
+.hero-buttons {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 760px) {
+    .hero {
+        min-height: 620px;
+        padding: 45px 6%;
+    }
+
+    .hero-content {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-portrait img {
+        object-position: center 25%;
+    }
+}
+
+/* =========================================
+   TECHPULSE UGANDA — BRAND THEME REDESIGN
+   Forest Green | Warm Ivory | Vibrant Orange
+========================================= */
+
+:root {
+    --bg: #F3F1E9;
+    --surface: #FFFDF7;
+    --surface-light: #E8E6DC;
+    --blue: #FF7900;
+    --cyan: #FFD166;
+    --white: #FFF8E8;
+    --muted: #68766E;
+    --brand-green: #102A23;
+    --brand-orange: #FF7900;
+    --brand-ivory: #FFF8E8;
+}
+
+/* PAGE FOUNDATION */
+body {
+    background: #F3F1E9 !important;
+    color: #19372D !important;
+}
+
+h1, h2, h3, h4 {
+    color: #19372D;
+}
+
+p {
+    color: #68766E;
+}
+
+/* HEADER AND NAVIGATION */
+.header {
+    background: #102A23 !important;
+    border-bottom: 1px solid rgba(255,255,255,.12) !important;
+}
+
+.logo {
+    color: #FFF8E8 !important;
+}
+
+.logo span {
+    color: #FF7900 !important;
+}
+
+nav a {
+    color: #E9EDE8 !important;
+}
+
+nav a:hover,
+nav a.active {
+    color: #FF7900 !important;
+}
+
+.menu-toggle {
+    color: #FFF8E8 !important;
+}
+
+/* LANDSCAPE HERO — KEEP THE IMAGE */
+.hero {
+    background-color: #102A23 !important;
+}
+
+.hero::after {
+    background: linear-gradient(
+        90deg,
+        rgba(5, 20, 14, .90) 0%,
+        rgba(5, 20, 14, .68) 48%,
+        rgba(5, 20, 14, .18) 100%
+    ) !important;
+}
+
+.hero-content h1,
+.hero-content .eyebrow,
+.hero-content .hero-description {
+    color: #FFF8E8 !important;
+}
+
+.hero h1 span {
+    color: #FF9A32 !important;
+}
+
+.hero-description {
+    text-shadow: 0 1px 5px rgba(0,0,0,.4);
+}
+
+/* BUTTONS */
+.btn.primary,
+.primary {
+    background: #FF7900 !important;
+    color: #FFFFFF !important;
+    border: 1px solid #FF7900 !important;
+}
+
+.btn.primary:hover,
+.primary:hover {
+    background: #E66D00 !important;
+}
+
+.btn.secondary,
+.secondary {
+    background: rgba(16,42,35,.35) !important;
+    color: #FFF8E8 !important;
+    border: 1px solid #FFF8E8 !important;
+}
+
+.btn.secondary:hover,
+.secondary:hover {
+    background: #FF7900 !important;
+    border-color: #FF7900 !important;
+    color: #FFFFFF !important;
+}
+
+/* STATS */
+.stats {
+    background: #102A23 !important;
+    color: #FFF8E8 !important;
+}
+
+.stats h2,
+.stats h3,
+.stats strong,
+.stats span {
+    color: #FFF8E8 !important;
+}
+
+.stats p {
+    color: #D6E0D8 !important;
+}
+
+/* GENERAL SECTIONS */
+.section,
+.learning {
+    background: #F3F1E9 !important;
+    color: #19372D !important;
+}
+
+.section-heading h2,
+.learning h2 {
+    color: #19372D !important;
+}
+
+.eyebrow {
+    color: #D96800 !important;
+}
+
+/* CATEGORY, NEWS AND COURSE CARDS */
+.category-card,
+.news-card,
+.course-card {
+    background: #FFFDF7 !important;
+    color: #19372D !important;
+    border: 1px solid #E2DED1 !important;
+    box-shadow: 0 8px 25px rgba(16,42,35,.06);
+}
+
+.category-card h2,
+.category-card h3,
+.news-card h2,
+.news-card h3,
+.course-card h2,
+.course-card h3 {
+    color: #19372D !important;
+}
+
+.category-card p,
+.news-card p,
+.course-card p {
+    color: #68766E !important;
+}
+
+.card-number,
+.category-icon {
+    color: #FF7900 !important;
+}
+
+.card-link {
+    color: #D96800 !important;
+}
+
+.category-card:hover,
+.news-card:hover,
+.course-card:hover {
+    border-color: #FF7900 !important;
+    box-shadow: 0 14px 32px rgba(16,42,35,.12);
+}
+
+/* LEARNING AREA */
+.learning-box {
+    background: #FFFDF7 !important;
+    border: 1px solid #E2DED1 !important;
+}
+
+.learning-item {
+    background: #F3F1E9 !important;
+    color: #19372D !important;
+    border: 1px solid #E2DED1 !important;
+}
+
+.learning-item h3,
+.learning-item h4 {
+    color: #19372D !important;
+}
+
+.learning-item p {
+    color: #68766E !important;
+}
+
+.learning-item.premium {
+    background: #102A23 !important;
+    color: #FFF8E8 !important;
+}
+
+.learning-item.premium h3,
+.learning-item.premium h4,
+.learning-item.premium p {
+    color: #FFF8E8 !important;
+}
+
+/* CALL TO ACTION */
+.cta {
+    background: #102A23 !important;
+    color: #FFF8E8 !important;
+}
+
+.cta h2,
+.cta h3,
+.cta p {
+    color: #FFF8E8 !important;
+}
+
+.cta .eyebrow {
+    color: #FF9A32 !important;
+}
+
+/* FOOTER */
+.footer {
+    background: #0B211B !important;
+    color: #FFF8E8 !important;
+    border-top: 3px solid #FF7900;
+}
+
+.footer h2,
+.footer h3,
+.footer p,
+.footer a {
+    color: #E9EDE8 !important;
+}
+
+.footer a:hover {
+    color: #FF7900 !important;
+}
+
+.footer .logo span {
+    color: #FF7900 !important;
+}
+
+/* MOBILE MENU */
+@media (max-width: 760px) {
+    nav {
+        background: #102A23 !important;
+    }
+
+    nav a {
+        color: #FFF8E8 !important;
+    }
+}
+
+/* =====================================
+   TECHPULSE — SOFT BLENDED COLOUR THEME
+   HERO IS INTENTIONALLY UNTOUCHED
+===================================== */
+
+/* Smooth page background */
+body {
+    background: linear-gradient(
+        180deg,
+        #F3F1E9 0%,
+        #F8F5EC 35%,
+        #EDEFE7 70%,
+        #F3F1E9 100%
+    ) !important;
+}
+
+/* Stats: green fades gently into the page */
+.stats {
+    background: linear-gradient(
+        110deg,
+        #102A23 0%,
+        #24483A 55%,
+        #426653 100%
+    ) !important;
+}
+
+/* Discovery section */
+.section {
+    background: linear-gradient(
+        180deg,
+        #F3F1E9 0%,
+        #F8F6EF 55%,
+        #EDEFE7 100%
+    ) !important;
+}
+
+/* Cards: subtle ivory-to-white blending */
+.category-card,
+.news-card,
+.course-card {
+    background: linear-gradient(
+        145deg,
+        #FFFDF7 0%,
+        #F7F5EC 100%
+    ) !important;
+    border: 1px solid rgba(16,42,35,.10) !important;
+    box-shadow: 0 10px 30px rgba(16,42,35,.07);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.category-card:hover,
+.news-card:hover,
+.course-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 18px 38px rgba(16,42,35,.13);
+}
+
+/* Learning section: gradual green-to-cream transition */
+.learning {
+    background: linear-gradient(
+        120deg,
+        #E5EBE2 0%,
+        #F4F2E9 48%,
+        #F9F5EA 100%
+    ) !important;
+}
+
+.learning-box {
+    background: linear-gradient(
+        145deg,
+        #FFFDF7 0%,
+        #E9EEE6 100%
+    ) !important;
+    border: 1px solid rgba(16,42,35,.09) !important;
+    box-shadow: 0 15px 40px rgba(16,42,35,.06);
+}
+
+.learning-item {
+    background: linear-gradient(
+        135deg,
+        #F8F6EF,
+        #E8EDE5
+    ) !important;
+}
+
+/* Premium learning card */
+.learning-item.premium {
+    background: linear-gradient(
+        135deg,
+        #102A23 0%,
+        #244B3A 65%,
+        #426653 100%
+    ) !important;
+    border: 1px solid rgba(255,255,255,.12) !important;
+}
+
+/* Call to action: rich blended green */
+.cta {
+    background: linear-gradient(
+        115deg,
+        #102A23 0%,
+        #1D4032 55%,
+        #315C45 100%
+    ) !important;
+}
+
+/* Footer: deeper green transition */
+.footer {
+    background: linear-gradient(
+        135deg,
+        #0B211B 0%,
+        #102A23 60%,
+        #1C3A2D 100%
+    ) !important;
+}
+
+/* Gentle transitions between page sections */
+.section,
+.stats,
+.learning,
+.cta,
+.footer {
+    transition: background .4s ease;
+}

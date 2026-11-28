@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Programming Lessons | TECHPULSE UGANDA</title>
+<meta name="description" content="Study programming with practical explanations, code examples, exercises and quizzes at TECHPULSE UGANDA.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TECHPULSE UGANDA Learning">
+<meta property="og:description" content="Study programming with practical explanations, code examples, exercises and quizzes at TECHPULSE UGANDA.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="TECHPULSE UGANDA Learning">
+<meta name="twitter:description" content="Study programming with practical explanations, code examples, exercises and quizzes at TECHPULSE UGANDA.">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/theme.css">
+</head>
+<body class="tp-lesson-page">
+
+<header>
+    <div class="container">
+        <h2>TECHPULSE UGANDA</h2>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="courses.html">Courses</a>
+            <a href="tutorials.html">Tutorials</a>
+            <a href="news.html">News</a>
+        </nav>
+    </div>
+</header>
+
+<main class="tp-lesson-shell">
+    <div class="tp-lesson-breadcrumb">
+        <a href="courses.html">← All courses</a>
+        <span>/ Learning centre / Lesson</span>
+    </div>
+
+    <section class="tp-lesson-hero">
+        <span class="tp-lesson-eyebrow">TECHPULSE LEARNING CENTRE</span>
+        <h1 id="lesson-title">Loading lesson...</h1>
+        <p id="lesson-meta" class="tp-lesson-meta"></p>
+        <div class="tp-lesson-hero-note">
+            Learn at your own pace. Practise as you go. Build real skills.
+        </div>
+    </section>
+
+    <div class="tp-lesson-layout">
+        <div class="tp-lesson-main">
+
+            <section class="tp-learning-card">
+                <span class="tp-section-label">01 · UNDERSTAND</span>
+                <h2>What you will learn</h2>
+                <p id="lesson-explanation"></p>
+            </section>
+
+            <section class="tp-learning-card tp-code-card">
+                <span class="tp-section-label">02 · EXPLORE</span>
+                <h2>Code example</h2>
+                <p class="tp-section-intro">Study this example and understand how the code works.</p>
+                <pre class="tp-code-display"><code id="lesson-example"></code></pre>
+            </section>
+
+            <section class="tp-learning-card tp-practice-card" id="practice-panel">
+                <span class="tp-section-label">03 · PRACTISE</span>
+                <h2>Try it yourself</h2>
+                <p id="editor-help" class="tp-section-intro"></p>
+                <label for="lesson-editor" class="tp-editor-label">Your code editor</label>
+                <textarea id="lesson-editor" class="lesson-code" spellcheck="false"></textarea>
+                <div class="tp-editor-actions">
+                    <button class="lesson-button" id="run-code" type="button">Run Code / Preview</button>
+                    <button class="lesson-button tp-reset-button" id="reset-code" type="button">Reset Example</button>
+                </div>
+                <div class="tp-preview-heading">Live preview / output</div>
+                <iframe id="lesson-preview" class="lesson-preview" title="Code preview" sandbox="allow-scripts"></iframe>
+                <p id="run-message" class="tp-run-message" aria-live="polite"></p>
+            </section>
+
+            <section class="tp-learning-card">
+                <span class="tp-section-label">04 · APPLY</span>
+                <h2>Practical exercise</h2>
+                <p id="lesson-task"></p>
+            </section>
+
+            <section class="tp-learning-card tp-quiz-card">
+                <span class="tp-section-label">05 · TEST YOURSELF</span>
+                <h2>Test your knowledge</h2>
+                <p id="lesson-question"></p>
+                <div id="quiz-options"></div>
+                <button class="lesson-button" id="check-answer" type="button">Check My Answer</button>
+                <p id="quiz-result" class="tp-quiz-result" aria-live="polite"></p>
+            </section>
+
+            <section class="tp-completion-card">
+                <span class="tp-section-label">06 · COMPLETE</span>
+                <h2>Lesson completion</h2>
+                <p>Finished studying and practising? Mark this lesson as complete to save your progress on this device.</p>
+                <div class="lesson-progress"><div id="progress-fill"></div></div>
+                <p id="progress-text">Not completed yet.</p>
+                <button class="lesson-button" id="complete-lesson" type="button">Mark Lesson Complete</button>
+            </section>
+
+        </div>
+
+        <aside class="tp-lesson-sidebar">
+            <div class="tp-sidebar-card">
+                <span class="tp-section-label">YOUR STUDY GUIDE</span>
+                <h3>Learning steps</h3>
+                <ol>
+                    <li>Understand the explanation</li>
+                    <li>Study the code example</li>
+                    <li>Practise in the editor</li>
+                    <li>Complete the exercise</li>
+                    <li>Test your knowledge</li>
+                    <li>Mark the lesson complete</li>
+                </ol>
+            </div>
+            <div class="tp-sidebar-card tp-sidebar-tip">
+                <h3>Learning tip</h3>
+                <p>Do not rush. Read carefully, experiment with the code and try to understand why each result happens.</p>
+            </div>
+            <a class="tp-sidebar-back" href="courses.html">← Explore more courses</a>
+        </aside>
+    </div>
+</main>
+
+<footer>
+    <h3>HYDRA TECH</h3>
+    <p>Powered by innovation. Driven by knowledge.</p>
+    <p>&copy; 2026 TECHPULSE UGANDA. All rights reserved.</p>
+</footer>
+
+<script src="assets/js/lesson-library.js"></script>
+<script src="assets/js/script.js"></script>
+</body>
+</html>

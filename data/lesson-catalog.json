@@ -1,0 +1,488 @@
+[
+  {
+    "id": "html-1",
+    "language": "HTML",
+    "title": "Introduction to HTML",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "HTML structures webpage content using elements called tags.",
+    "code": "<!DOCTYPE html>\n<html>\n<head><title>My Page</title></head>\n<body>\n  <h1>Hello World</h1>\n  <p>My first webpage.</p>\n</body>\n</html>",
+    "task": "Create a webpage with a heading and two paragraphs.",
+    "question": "What does HTML stand for?",
+    "options": [
+      "HyperText Markup Language",
+      "HighText Machine Language",
+      "Home Tool Markup Language"
+    ],
+    "answer": 0,
+    "runnable": true
+  },
+  {
+    "id": "html-2",
+    "language": "HTML",
+    "title": "HTML Elements and Attributes",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Elements define webpage content. Attributes provide additional information. For example, href specifies a link destination.",
+    "code": "<h1>My Website</h1>\n<a href=\"https://example.com\">Visit Example</a>\n<img src=\"photo.jpg\" alt=\"A photograph\">\n<p class=\"intro\">Welcome!</p>",
+    "task": "Create a heading, a link and an image with alternative text.",
+    "question": "Which attribute specifies a link destination?",
+    "options": [
+      "src",
+      "href",
+      "alt"
+    ],
+    "answer": 1,
+    "runnable": true
+  },
+  {
+    "id": "html-3",
+    "language": "HTML",
+    "title": "HTML Forms and Semantic Structure",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Forms collect information. Semantic elements such as header, nav, main, section and footer describe the purpose of page regions.",
+    "code": "<header><h1>Registration</h1></header>\n<main>\n  <form>\n    <label>Name:\n      <input type=\"text\" required>\n    </label>\n    <button type=\"submit\">Register</button>\n  </form>\n</main>\n<footer>TECHPULSE UGANDA</footer>",
+    "task": "Build a simple registration form with a name field and submit button.",
+    "question": "Which element collects user input?",
+    "options": [
+      "form",
+      "footer",
+      "title"
+    ],
+    "answer": 0,
+    "runnable": true
+  },
+  {
+    "id": "css-1",
+    "language": "CSS",
+    "title": "Introduction to CSS",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "CSS means Cascading Style Sheets. It controls colours, spacing, fonts and the layout of HTML pages.",
+    "code": "body {\n  background: #F5F3E8;\n  color: #344238;\n  font-family: Arial, sans-serif;\n}\nh1 {\n  color: #245C45;\n}",
+    "task": "Change a webpage background and heading colour.",
+    "question": "What does CSS control?",
+    "options": [
+      "Database storage",
+      "Webpage appearance",
+      "Server hardware"
+    ],
+    "answer": 1,
+    "runnable": true
+  },
+  {
+    "id": "css-2",
+    "language": "CSS",
+    "title": "Selectors and the Box Model",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Selectors choose HTML elements. Every element has content, padding, border and margin.",
+    "code": ".card {\n  width: 250px;\n  padding: 20px;\n  border: 2px solid green;\n  margin: 15px;\n}",
+    "task": "Create a card with padding, border and margin.",
+    "question": "Which property adds space inside an element's border?",
+    "options": [
+      "margin",
+      "padding",
+      "outline"
+    ],
+    "answer": 1,
+    "runnable": true
+  },
+  {
+    "id": "css-3",
+    "language": "CSS",
+    "title": "Flexbox and Responsive Design",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Flexbox arranges items along rows or columns. Media queries adapt layouts to different screen sizes.",
+    "code": ".container {\n  display: flex;\n  gap: 15px;\n  flex-wrap: wrap;\n}\n@media (max-width: 600px) {\n  .container { flex-direction: column; }\n}",
+    "task": "Create a flexible row that becomes a column on small screens.",
+    "question": "Which CSS feature adapts styles to screen conditions?",
+    "options": [
+      "Media query",
+      "SQL query",
+      "HTML attribute"
+    ],
+    "answer": 0,
+    "runnable": true
+  },
+  {
+    "id": "javascript-1",
+    "language": "JavaScript",
+    "title": "JavaScript Fundamentals",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "JavaScript adds behaviour to websites. Variables store values and functions group reusable instructions.",
+    "code": "const student = \"Alpha\";\nlet score = 85;\n\nfunction greet(name) {\n  return \"Hello \" + name;\n}\n\nconsole.log(greet(student));",
+    "task": "Create a variable for your name and a function that greets you.",
+    "question": "Which keyword declares a variable that can be reassigned?",
+    "options": [
+      "const",
+      "let",
+      "static"
+    ],
+    "answer": 1,
+    "runnable": true
+  },
+  {
+    "id": "javascript-2",
+    "language": "JavaScript",
+    "title": "Conditions, Loops and Arrays",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Conditions make decisions. Loops repeat instructions. Arrays store ordered collections of values.",
+    "code": "const marks = [70, 85, 90];\n\nfor (let i = 0; i < marks.length; i++) {\n  if (marks[i] >= 80) {\n    console.log(\"Good result\");\n  }\n}",
+    "task": "Create an array of five marks and print each one.",
+    "question": "Which structure stores multiple ordered values?",
+    "options": [
+      "Array",
+      "Boolean",
+      "Function"
+    ],
+    "answer": 0,
+    "runnable": true
+  },
+  {
+    "id": "javascript-3",
+    "language": "JavaScript",
+    "title": "DOM and Events",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "The Document Object Model lets JavaScript access and change webpage elements. Events respond to actions such as clicks.",
+    "code": "const button = document.querySelector(\"button\");\nconst heading = document.querySelector(\"h1\");\n\nbutton.addEventListener(\"click\", () => {\n  heading.textContent = \"Button clicked!\";\n});",
+    "task": "Make a button change a heading when clicked.",
+    "question": "Which method listens for an event?",
+    "options": [
+      "addEventListener",
+      "getAttribute",
+      "parseInt"
+    ],
+    "answer": 0,
+    "runnable": true
+  },
+  {
+    "id": "python-1",
+    "language": "Python",
+    "title": "Python Fundamentals",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "Python is a general-purpose programming language known for readable syntax. It is used in automation, web development and data analysis.",
+    "code": "name = \"Alpha\"\nage = 20\n\nprint(\"Hello\", name)\nprint(\"Age:\", age)",
+    "task": "Create variables for your name and age, then print them.",
+    "question": "Which function displays output in Python?",
+    "options": [
+      "echo()",
+      "print()",
+      "show()"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "python-2",
+    "language": "Python",
+    "title": "Python Decisions and Loops",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "if and else choose between paths. for and while loops repeat instructions.",
+    "code": "marks = 75\n\nif marks >= 50:\n    print(\"Pass\")\nelse:\n    print(\"Try again\")\n\nfor number in range(1, 6):\n    print(number)",
+    "task": "Write a program that checks whether a number is positive or negative.",
+    "question": "Which keyword begins a conditional statement?",
+    "options": [
+      "when",
+      "if",
+      "choose"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "python-3",
+    "language": "Python",
+    "title": "Python Functions and Collections",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Functions package reusable code. Lists hold ordered values and dictionaries store key-value pairs.",
+    "code": "def average(numbers):\n    return sum(numbers) / len(numbers)\n\nmarks = [70, 80, 90]\nprint(average(marks))\n\nstudent = {\"name\": \"Amina\", \"score\": 85}\nprint(student[\"name\"])",
+    "task": "Write a function that adds two numbers.",
+    "question": "Which Python structure stores key-value pairs?",
+    "options": [
+      "List",
+      "Dictionary",
+      "Tuple"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "c-1",
+    "language": "C",
+    "title": "Introduction to C",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "C is a compiled programming language. A C program commonly starts execution in the main function.",
+    "code": "#include <stdio.h>\n\nint main(void) {\n    printf(\"Hello, world!\\n\");\n    return 0;\n}",
+    "task": "Write a program that prints your name.",
+    "question": "Which function is the usual entry point of a C program?",
+    "options": [
+      "start()",
+      "main()",
+      "run()"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "c-2",
+    "language": "C",
+    "title": "C Variables and Conditions",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Variables have declared types. Conditions allow a program to make decisions.",
+    "code": "#include <stdio.h>\n\nint main(void) {\n    int age = 20;\n\n    if (age >= 18) {\n        printf(\"Adult\\n\");\n    } else {\n        printf(\"Minor\\n\");\n    }\n    return 0;\n}",
+    "task": "Declare an integer and check whether it is even or odd.",
+    "question": "Which type stores a whole number?",
+    "options": [
+      "int",
+      "char*",
+      "float only"
+    ],
+    "answer": 0,
+    "runnable": false
+  },
+  {
+    "id": "c-3",
+    "language": "C",
+    "title": "C Loops and Functions",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Loops repeat code. Functions divide a program into reusable parts.",
+    "code": "#include <stdio.h>\n\nint square(int n) {\n    return n * n;\n}\n\nint main(void) {\n    for (int i = 1; i <= 5; i++) {\n        printf(\"%d\\n\", square(i));\n    }\n    return 0;\n}",
+    "task": "Create a function that returns the cube of a number.",
+    "question": "Which keyword returns a value from a function?",
+    "options": [
+      "break",
+      "return",
+      "continue"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "cpp-1",
+    "language": "C++",
+    "title": "Introduction to C++",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "C++ builds on C and supports procedural, object-oriented and generic programming.",
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    cout << \"Hello, world!\" << endl;\n    return 0;\n}",
+    "task": "Print a welcome message using cout.",
+    "question": "Which stream is commonly used for output in C++?",
+    "options": [
+      "cin",
+      "cout",
+      "cerr only"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "cpp-2",
+    "language": "C++",
+    "title": "C++ Variables and Control Flow",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Variables store typed values. if statements and loops control program flow.",
+    "code": "#include <iostream>\nusing namespace std;\n\nint main() {\n    int marks = 82;\n    if (marks >= 50) {\n        cout << \"Pass\";\n    } else {\n        cout << \"Fail\";\n    }\n    return 0;\n}",
+    "task": "Write a program that checks whether a number is positive.",
+    "question": "Which keyword starts a decision statement?",
+    "options": [
+      "if",
+      "loop",
+      "caseonly"
+    ],
+    "answer": 0,
+    "runnable": false
+  },
+  {
+    "id": "cpp-3",
+    "language": "C++",
+    "title": "C++ Classes and Objects",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "A class defines a type with data and functions. An object is an instance of a class.",
+    "code": "#include <iostream>\nusing namespace std;\n\nclass Student {\npublic:\n    string name;\n\n    void introduce() {\n        cout << \"I am \" << name;\n    }\n};\n\nint main() {\n    Student learner;\n    learner.name = \"Amina\";\n    learner.introduce();\n    return 0;\n}",
+    "task": "Create a Car class with a brand field and a display function.",
+    "question": "What is an instance of a class called?",
+    "options": [
+      "Object",
+      "Loop",
+      "Header"
+    ],
+    "answer": 0,
+    "runnable": false
+  },
+  {
+    "id": "java-1",
+    "language": "Java",
+    "title": "Introduction to Java",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "Java is a class-based programming language. Java source code is compiled to bytecode for the Java Virtual Machine.",
+    "code": "public class Main {\n    public static void main(String[] args) {\n        System.out.println(\"Hello, world!\");\n    }\n}",
+    "task": "Change the program to print your name.",
+    "question": "Which method is the standard Java entry point?",
+    "options": [
+      "start()",
+      "main()",
+      "execute()"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "java-2",
+    "language": "Java",
+    "title": "Java Variables and Decisions",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Java uses declared types such as int, double, boolean and String. Conditions control which code runs.",
+    "code": "public class Main {\n    public static void main(String[] args) {\n        int marks = 76;\n\n        if (marks >= 50) {\n            System.out.println(\"Pass\");\n        } else {\n            System.out.println(\"Fail\");\n        }\n    }\n}",
+    "task": "Create a program that checks whether a number is even.",
+    "question": "Which type stores true or false?",
+    "options": [
+      "String",
+      "boolean",
+      "double"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "java-3",
+    "language": "Java",
+    "title": "Java Classes and Objects",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Classes describe objects. Constructors initialise new objects, while methods define behaviour.",
+    "code": "class Student {\n    String name;\n\n    Student(String studentName) {\n        name = studentName;\n    }\n\n    void introduce() {\n        System.out.println(\"I am \" + name);\n    }\n}\n\npublic class Main {\n    public static void main(String[] args) {\n        Student s = new Student(\"Amina\");\n        s.introduce();\n    }\n}",
+    "task": "Create a Book class with a title field and a method to display it.",
+    "question": "What creates and initialises an object?",
+    "options": [
+      "Constructor",
+      "Package",
+      "Loop"
+    ],
+    "answer": 0,
+    "runnable": false
+  },
+  {
+    "id": "php-1",
+    "language": "PHP",
+    "title": "Introduction to PHP",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "PHP is a server-side scripting language commonly used to build dynamic websites.",
+    "code": "<?php\n$name = \"Alpha\";\necho \"Hello, \" . $name;\n?>",
+    "task": "Create a variable containing your name and display it.",
+    "question": "Where does PHP normally execute?",
+    "options": [
+      "Only in CSS",
+      "On the server",
+      "Inside an image"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "php-2",
+    "language": "PHP",
+    "title": "PHP Conditions and Loops",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "PHP supports conditions and loops for decisions and repetition.",
+    "code": "<?php\n$score = 80;\n\nif ($score >= 50) {\n    echo \"Pass\";\n} else {\n    echo \"Fail\";\n}\n\nfor ($i = 1; $i <= 5; $i++) {\n    echo $i;\n}\n?>",
+    "task": "Write a loop that displays numbers from 1 to 10.",
+    "question": "Which keyword starts a conditional statement?",
+    "options": [
+      "if",
+      "repeat",
+      "decide"
+    ],
+    "answer": 0,
+    "runnable": false
+  },
+  {
+    "id": "php-3",
+    "language": "PHP",
+    "title": "PHP Forms and Functions",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Functions reuse logic. PHP can receive submitted form data from web requests; input must always be validated.",
+    "code": "<?php\nfunction greet($name) {\n    return \"Hello, \" . htmlspecialchars($name);\n}\n\necho greet(\"Amina\");\n?>",
+    "task": "Create a function that adds two numbers.",
+    "question": "Which keyword defines a PHP function?",
+    "options": [
+      "method",
+      "function",
+      "def"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "sql-1",
+    "language": "SQL",
+    "title": "Introduction to Databases and SQL",
+    "level": "Beginner",
+    "access": "free",
+    "explanation": "A relational database stores information in tables. SQL is used to define, retrieve and change data.",
+    "code": "CREATE TABLE students (\n    id INTEGER PRIMARY KEY,\n    name VARCHAR(100),\n    score INTEGER\n);\n\nINSERT INTO students (id, name, score)\nVALUES (1, 'Amina', 85);",
+    "task": "Design a table for books with an ID, title and author.",
+    "question": "What is SQL mainly used for?",
+    "options": [
+      "Styling pages",
+      "Managing relational data",
+      "Editing videos"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "sql-2",
+    "language": "SQL",
+    "title": "SQL Queries and Filtering",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "SELECT retrieves records. WHERE filters rows according to a condition. ORDER BY sorts results.",
+    "code": "SELECT name, score\nFROM students\nWHERE score >= 50\nORDER BY score DESC;",
+    "task": "Write a query to select all students with scores above 70.",
+    "question": "Which clause filters rows?",
+    "options": [
+      "ORDER BY",
+      "WHERE",
+      "GROUP BY"
+    ],
+    "answer": 1,
+    "runnable": false
+  },
+  {
+    "id": "sql-3",
+    "language": "SQL",
+    "title": "SQL Relationships and Joins",
+    "level": "Intermediate",
+    "access": "free",
+    "explanation": "Primary keys identify rows. Foreign keys connect related tables. JOIN combines matching records from tables.",
+    "code": "SELECT students.name, courses.title\nFROM students\nJOIN enrolments\n  ON students.id = enrolments.student_id\nJOIN courses\n  ON courses.id = enrolments.course_id;",
+    "task": "Describe how a student table can connect to a course table.",
+    "question": "What does a foreign key do?",
+    "options": [
+      "Styles a table",
+      "Links related records",
+      "Deletes every row"
+    ],
+    "answer": 1,
+    "runnable": false
+  }
+]

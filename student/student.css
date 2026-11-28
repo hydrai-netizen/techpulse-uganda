@@ -1,0 +1,67 @@
+.student-container {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.student-panel {
+    background: #E5EEDD;
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 5px 20px rgba(36, 92, 69, 0.10);
+}
+
+.student-panel h1,
+.student-panel h2 {
+    color: #245C45;
+}
+
+.student-panel label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 7px;
+    font-weight: 600;
+    color: #344238;
+}
+
+.student-panel input {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #78A96B;
+    border-radius: 7px;
+    background: #F5F3E8;
+    color: #344238;
+    box-sizing: border-box;
+}
+
+.student-panel button {
+    width: 100%;
+    margin-top: 22px;
+    padding: 14px;
+    border: none;
+    border-radius: 7px;
+    background: #245C45;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.student-panel button:hover {
+    background: #78A96B;
+}
+
+.student-panel button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.student-panel a {
+    color: #245C45;
+    font-weight: 600;
+}
+
+#register-message,
+#login-message {
+    margin-top: 15px;
+    font-weight: 600;
+}

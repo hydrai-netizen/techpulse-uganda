@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TECHPULSE | Admin Dashboard</title>
+<link rel="stylesheet" href="/admin/admin.css?v=6">
+</head>
+<body>
+
+<section id="login-screen" class="login-screen">
+    <div class="login-card">
+        <h1>TECH<span>PULSE</span></h1>
+        <p>Administrator access</p>
+        <form id="login-form">
+            <label for="admin-password">Administrator password</label>
+            <input type="password" id="admin-password"
+                   required autocomplete="current-password"
+                   placeholder="Enter your password">
+            <button type="submit">Sign In</button>
+            <p id="login-message" role="alert"></p>
+        </form>
+        <small>HYDRA TECH</small>
+    </div>
+</section>
+
+
+<aside class="sidebar">
+    <h2>TECH<span>PULSE</span></h2>
+    <p class="admin-label">CONTENT MANAGEMENT</p>
+    <nav>
+        <a class="active" href="#dashboard">Dashboard</a>
+        <a href="#articles">Manage Articles</a>
+        <a href="#editor">Create Article</a>
+    </nav>
+
+    <p class="admin-label nav-group-label">ADMINISTRATION</p>
+    <nav>
+        <a href="#enrolments">Manage Enrolments <span id="enrolment-pending-badge" class="unread-nav-badge" hidden>0</span></a>
+        <a href="#contact-messages">Contact Messages <span id="contact-unread-badge" class="unread-nav-badge" hidden>0</span></a>
+        <a href="../index.html">View Website</a>
+    </nav>
+    <p class="side-footer">HYDRA TECH</p>
+</aside>
+
+<main class="main">
+    <header>
+        <div>
+            <p class="eyebrow">CONTENT MANAGEMENT</p>
+            <h1>Admin Dashboard</h1>
+        </div>
+        <div><span class="admin-status">LOCAL ADMIN</span> <button type="button" id="logout-button">Logout</button></div>
+    </header>
+
+    <section id="dashboard" class="dashboard-overview">
+        <h2>Dashboard Overview</h2>
+        <p class="dashboard-intro">Welcome to your TECHPULSE UGANDA administration centre.</p>
+
+        <h3 class="dashboard-subheading">Article Statistics</h3>
+        <div class="stats">
+            <div class="stat"><p>Total Articles</p><h2 id="total">0</h2></div>
+            <div class="stat"><p>Published</p><h2 id="published">0</h2></div>
+            <div class="stat"><p>Drafts</p><h2 id="drafts">0</h2></div>
+        </div>
+
+        <h3 class="dashboard-subheading">Pending Actions</h3>
+        <div class="stats dashboard-alert-stats">
+            <div class="stat">
+                <p>Unread Messages</p>
+                <h2 id="dashboard-unread-messages">0</h2>
+                <a href="#contact-messages">Open Inbox</a>
+            </div>
+            <div class="stat">
+                <p>Pending Enrolments</p>
+                <h2 id="dashboard-pending-enrolments">0</h2>
+                <a href="#enrolments">Review Applications</a>
+            </div>
+        </div>
+
+        <h3 class="dashboard-subheading">Quick Actions</h3>
+        <div class="dashboard-quick-actions">
+            <a href="#editor">Create Article</a>
+            <a href="#articles">Manage Articles</a>
+            <a href="#contact-messages">View Messages</a>
+            <a href="#enrolments">Manage Enrolments</a>
+        </div>
+    </section>
+
+    <section id="articles" class="panel">
+        <h2>Manage Articles</h2>
+        <div id="article-list">Loading articles...</div>
+    </section>
+
+    <section id="editor" class="panel">
+        <h2 id="editor-title">Create New Article</h2>
+
+        <form id="article-form">
+            <input type="hidden" id="article-id">
+
+            <label>Article title</label>
+            <input id="title" required placeholder="Enter article title">
+
+            <label>Category</label>
+            <select id="category">
+                <option>Technology News</option>
+                <option>Education</option>
+                <option>Programming</option>
+                <option>Digital Skills</option>
+                <option>How-to Guides</option>
+                <option>Tech Reviews</option>
+            </select>
+
+            <label>Short description</label>
+            <textarea id="summary" rows="3" required
+            placeholder="Briefly describe the article"></textarea>
+
+            <label>Article featured image</label>
+            <input type="file" id="image" accept="image/jpeg,image/png,image/webp">
+
+            <img id="image-preview"
+                 alt="Article image preview"
+                 style="display:none; max-width:100%; max-height:220px; margin:12px 0; border-radius:10px;">
+
+            <label>Article content</label>
+            <textarea id="content" rows="9" required
+            placeholder="Write your article here"></textarea>
+
+            <label>Publication status</label>
+            <select id="status">
+                <option value="draft">Save as Draft</option>
+                <option value="published">Publish Article</option>
+            </select>
+
+            <div class="actions">
+                <button type="submit">Save Article</button>
+                <button type="button" class="cancel" id="reset">Clear Form</button>
+            </div>
+            <p id="message"></p>
+        </form>
+    </section>
+
+    <section id="enrolments" class="panel">
+        <h2>Premium Course Enrolments</h2>
+
+        <div class="stats">
+            <div class="stat"><p>Total Applications</p><h2 id="enrolment-total">0</h2></div>
+            <div class="stat"><p>Pending</p><h2 id="enrolment-pending">0</h2></div>
+            <div class="stat"><p>Approved</p><h2 id="enrolment-approved">0</h2></div>
+            <div class="stat"><p>Rejected</p><h2 id="enrolment-rejected">0</h2></div>
+        </div>
+
+        <div id="enrolment-list">Loading applications...</div>
+    </section>
+
+    <section id="contact-messages" class="panel">
+        <h2>Contact Messages</h2>
+
+        <div class="stats">
+            <div class="stat"><p>Total Messages</p><h2 id="contact-message-total">0</h2></div>
+            <div class="stat"><p>Unread</p><h2 id="contact-message-unread">0</h2></div>
+        </div>
+
+        <div id="contact-message-list">Loading messages...</div>
+        <div id="contact-message-detail" hidden></div>
+    </section>
+
+
+
+
+
+
+
+
+
+</main>
+
+<script src="/admin/admin.js?v=8"></script>
+</body>
+</html>

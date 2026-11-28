@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Login | TECHPULSE UGANDA</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h2>TECHPULSE UGANDA</h2>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../courses.html">Courses</a>
+            <a href="register.html">Create Account</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container student-container">
+    <section class="student-panel">
+        <h1>Student Login</h1>
+        <p>Sign in to continue learning.</p>
+
+        <form id="login-form">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required
+                autocomplete="email" placeholder="Enter your email">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" required
+                autocomplete="current-password" placeholder="Enter your password">
+
+            <button type="submit" id="login-button">Sign In</button>
+            <p id="login-message" role="alert"></p>
+        </form>
+
+        <p>New student? <a href="register.html">Create an account</a></p>
+    </section>
+</main>
+
+<footer>
+    <h3>HYDRA TECH</h3>
+    <p>Powered by innovation. Driven by knowledge.</p>
+    <p>&copy; 2026 TECHPULSE UGANDA. All rights reserved.</p>
+</footer>
+
+<script src="student.js"></script>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>

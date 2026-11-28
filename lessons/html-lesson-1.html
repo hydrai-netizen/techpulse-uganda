@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HTML Lesson 1 | TECHPULSE UGANDA</title>
+<link rel="stylesheet" href="../assets/css/style.css">
+<link rel="stylesheet" href="../assets/css/theme.css">
+<style>
+.lesson-container{max-width:950px;margin:30px auto;padding:0 16px}
+.lesson-panel{background:#E5EEDD;padding:22px;border-radius:12px;margin:20px 0;color:#344238}
+.lesson-panel h2,.lesson-panel h3{color:#245C45}
+.lesson-code{width:100%;min-height:210px;padding:14px;border:1px solid #78A96B;border-radius:8px;background:#18251F;color:#E5EEDD;font-family:monospace;font-size:14px;line-height:1.6;resize:vertical}
+.lesson-button{background:#245C45;color:white;border:0;padding:12px 20px;border-radius:7px;margin:10px 5px 10px 0;cursor:pointer}
+.lesson-preview{width:100%;height:240px;border:1px solid #78A96B;border-radius:8px;background:white}
+.quiz-option{display:block;padding:12px;margin:10px 0;background:white;border:1px solid #78A96B;border-radius:8px;cursor:pointer}
+.lesson-result{font-weight:bold;margin-top:12px}
+.lesson-progress{height:9px;background:#C9D8C1;border-radius:10px;overflow:hidden}
+.lesson-progress div{height:100%;width:0;background:#245C45;transition:width .3s}
+</style>
+</head>
+<body>
+<header>
+<div class="container">
+<h2>TECHPULSE UGANDA</h2>
+<nav>
+<a href="../index.html">Home</a>
+<a href="../courses.html">Courses</a>
+<a href="../tutorials.html">Tutorials</a>
+<a href="../news.html">News</a>
+</nav>
+</div>
+</header>
+
+<main class="lesson-container">
+<a href="../courses.html">← Back to Courses</a>
+
+<section class="hero">
+<h1>HTML Lesson 1: Introduction to HTML</h1>
+<p>Your first step towards building websites.</p>
+<p><strong>Course:</strong> HTML & CSS | <strong>Level:</strong> Beginner | <strong>Lesson:</strong> 1 of 10</p>
+</section>
+
+<section class="lesson-panel">
+<h2>What you will learn</h2>
+<ul>
+<li>What HTML means.</li>
+<li>What HTML is used for.</li>
+<li>How an HTML document is structured.</li>
+<li>How to create your first webpage.</li>
+</ul>
+</section>
+
+<section class="lesson-panel">
+<h2>1. What is HTML?</h2>
+<p>HTML stands for <strong>HyperText Markup Language</strong>.</p>
+<p>It is the standard markup language used to structure content on webpages.</p>
+<p>HTML tells a browser which parts of a page are headings, paragraphs, images, links and other elements.</p>
+<p>Think of a website as a house:</p>
+<ul>
+<li>HTML provides the structure of the house.</li>
+<li>CSS controls its appearance and decoration.</li>
+<li>JavaScript adds interactive behaviour.</li>
+</ul>
+</section>
+
+<section class="lesson-panel">
+<h2>2. Your first HTML document</h2>
+<p>Look at this example:</p>
+<pre><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+    &lt;title&gt;My First Website&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World!&lt;/h1&gt;
+    &lt;p&gt;I am learning HTML.&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+
+<h3>Understanding the code</h3>
+<ul>
+<li><strong>DOCTYPE:</strong> Declares an HTML document.</li>
+<li><strong>html:</strong> Contains the whole webpage.</li>
+<li><strong>head:</strong> Holds page information.</li>
+<li><strong>title:</strong> Sets the browser tab title.</li>
+<li><strong>body:</strong> Holds visible page content.</li>
+<li><strong>h1:</strong> Creates a main heading.</li>
+<li><strong>p:</strong> Creates a paragraph.</li>
+</ul>
+</section>
+
+<section class="lesson-panel">
+<h2>3. Try it yourself</h2>
+<p>Edit the code below and press <strong>Run Code</strong> to see your webpage.</p>
+
+<textarea id="html-editor" class="lesson-code" spellcheck="false"><!DOCTYPE html>
+<html>
+<head>
+    <title>My First Website</title>
+</head>
+<body>
+    <h1>Hello World!</h1>
+    <p>I am learning HTML at TECHPULSE UGANDA.</p>
+</body>
+</html></textarea>
+
+<button class="lesson-button" id="run-code">Run Code</button>
+<button class="lesson-button" id="reset-code">Reset Code</button>
+
+<h3>Live webpage preview</h3>
+<iframe id="preview" class="lesson-preview"
+sandbox="allow-scripts"></iframe>
+</section>
+
+<section class="lesson-panel">
+<h2>4. Practical exercise</h2>
+<p>Create a webpage about yourself.</p>
+<ol>
+<li>Change the heading to your name.</li>
+<li>Add a paragraph introducing yourself.</li>
+<li>Add another heading called My Interests.</li>
+<li>Add a paragraph describing your interests.</li>
+<li>Run your code and inspect the result.</li>
+</ol>
+</section>
+
+<section class="lesson-panel">
+<h2>5. Test your knowledge</h2>
+<p><strong>Question 1:</strong> What does HTML stand for?</p>
+<label class="quiz-option"><input type="radio" name="q1" value="a"> HyperText Markup Language</label>
+<label class="quiz-option"><input type="radio" name="q1" value="b"> HighText Machine Language</label>
+<label class="quiz-option"><input type="radio" name="q1" value="c"> Hyper Transfer Machine Language</label>
+
+<p><strong>Question 2:</strong> Which HTML element creates a paragraph?</p>
+<label class="quiz-option"><input type="radio" name="q2" value="a"> &lt;h1&gt;</label>
+<label class="quiz-option"><input type="radio" name="q2" value="b"> &lt;p&gt;</label>
+<label class="quiz-option"><input type="radio" name="q2" value="c"> &lt;body&gt;</label>
+
+<p><strong>Question 3:</strong> Which element contains visible webpage content?</p>
+<label class="quiz-option"><input type="radio" name="q3" value="a"> &lt;head&gt;</label>
+<label class="quiz-option"><input type="radio" name="q3" value="b"> &lt;title&gt;</label>
+<label class="quiz-option"><input type="radio" name="q3" value="c"> &lt;body&gt;</label>
+
+<button class="lesson-button" id="check-quiz">Submit Answers</button>
+<p id="quiz-result" class="lesson-result" aria-live="polite"></p>
+</section>
+
+<section class="lesson-panel">
+<h2>Lesson completion</h2>
+<div class="lesson-progress"><div id="progress-fill"></div></div>
+<p id="progress-text">Not completed yet.</p>
+<button class="lesson-button" id="complete-lesson">Mark Lesson Complete</button>
+</section>
+
+<p><a href="../courses.html">Return to all courses</a></p>
+</main>
+
+<footer>
+<h3>HYDRA TECH</h3>
+<p>Powered by innovation. Driven by knowledge.</p>
+<p>&copy; 2026 TECHPULSE UGANDA. All rights reserved.</p>
+</footer>
+
+<script src="../assets/js/lessons/html-lesson-1.js"></script>
+</body>
+</html>

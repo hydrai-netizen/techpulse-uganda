@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Student Account | TECHPULSE UGANDA</title>
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/theme.css">
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+<header>
+    <div class="container">
+        <h2>TECHPULSE UGANDA</h2>
+        <nav>
+            <a href="../index.html">Home</a>
+            <a href="../courses.html">Courses</a>
+            <a href="login.html">Student Login</a>
+        </nav>
+    </div>
+</header>
+
+<main class="container student-container">
+    <section class="student-panel">
+        <h1>Create Your Student Account</h1>
+        <p>Join TECHPULSE UGANDA and start learning.</p>
+
+        <form id="register-form">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" required minlength="2" maxlength="100"
+                autocomplete="name" placeholder="Enter your full name">
+
+            <label for="email">Email Address</label>
+            <input type="email" id="email" required maxlength="254"
+                autocomplete="email" placeholder="Enter your email">
+
+            <label for="password">Create Password</label>
+            <input type="password" id="password" required minlength="10"
+                maxlength="128" autocomplete="new-password"
+                placeholder="At least 10 characters">
+
+            <button type="submit" id="register-button">Create Account</button>
+            <p id="register-message" role="alert"></p>
+        </form>
+
+        <p>Already have an account? <a href="login.html">Sign in</a></p>
+    </section>
+</main>
+
+<footer>
+    <h3>HYDRA TECH</h3>
+    <p>Powered by innovation. Driven by knowledge.</p>
+    <p>&copy; 2026 TECHPULSE UGANDA. All rights reserved.</p>
+</footer>
+
+<script src="student.js"></script>
+<script src="../assets/js/script.js"></script>
+</body>
+</html>
