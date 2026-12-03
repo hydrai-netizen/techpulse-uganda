@@ -1473,6 +1473,7 @@ ${urls.map(item => `  <url>
         const ext = path.extname(file);
         const types = {
             '.html': 'text/html',
+            '.txt': 'text/plain',
             '.css': 'text/css',
             '.js': 'application/javascript',
             '.json': 'application/json',
